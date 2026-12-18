@@ -38,4 +38,4 @@ web site</a>:
 - Put the "household_power_consumption.txt" file in your working directory.
 - Load the "Plotting_project.R" into R, the png files will appear in your working directory.
 
-
+note: for an unknown reason, every graph with a datetime axis generated on my computer show label the axis with a different date format than the weekdays shown in the example, it should however produce the same png as the example when the program is ran on your computer.
